@@ -1,0 +1,39 @@
+GIT AND GITHUB
+---------------
+
+GITHUB
+-------
+- its a cloud(cloud means internet. internet avelabil ayitula data annu cloud.) platform where user can store and share data(data means codes).
+
+features of github
+---------------------
+- store and share code
+- version control system
+- can host minor projects(minor project means basce technolagy (html,css,js.. react / angular dose not host its advance technolagys))
+- collabration - mmultypal user can update and store in repositery(repositery means storeg in github)
+
+
+GIT
+----
+- its a tool to do operations in github
+
+Repository - storage space
+- git storage - local Repository
+- github storage - remote Repository
+
+operations
+-----------
+1) push - uploading the data to github / - local repo to remote repo
+2) clone - downloading the entire data from github / remote repo to local repo
+3) pull - downloading only the updated data / remote repo to local repo
+
+
+PUSH operations
+----------------
+command
+-------
+
+- git init - to create a local repo
+- git status
+- git add .- to save the file to staging area(-git hidden folder [ . means all fills add avan annu])
+- git commit - to add and save code to local repo
